@@ -1,0 +1,22 @@
+CHESS STRATEGY
+Chess Strategy Fundamentals
+
+1. Control the Center: Occupy central squares (d4, d5, e4, e5) with pawns and pieces for maximum mobility.
+
+2. Develop Pieces Early: Bring out knights and bishops quickly to active squares.
+
+3. King Safety: Castle early to protect your king and connect rooks.
+
+4. Pawn Structure: Avoid creating weaknesses like isolated or doubled pawns.
+
+5. Piece Coordination: Position your pieces to work together harmoniously.
+
+6. Material vs. Position: Sometimes a positional advantage is worth more than material gain.
+
+7. Plan Formation: Always play with a plan based on the position's requirements.
+
+8. Endgame Technique: Learn basic checkmates and pawn endgame principles.
+
+9. Time Management: Use your clock time wisely, especially in critical positions.
+
+10. Analyze Games: Review your games to identify mistakes and improve.
